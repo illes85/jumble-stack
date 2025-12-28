@@ -1,0 +1,78 @@
+.game-board {
+  display: grid;
+  border: 2px solid #333;
+  background-color: #f0f0f0;
+  width: calc(var(--cell-size) * var(--board-width)); /* dynamic width */
+  height: calc(var(--cell-size) * var(--board-height)); /* dynamic height */
+}
+
+/* Define a custom property for cell size, can be overridden by JS */
+.game-board {
+  --cell-size: 30px; /* Default cell size */
+  --board-width: 10;
+  --board-height: 20;
+}
+
+.grid-cell {
+  width: var(--cell-size);
+  height: var(--cell-size);
+  border: 1px solid #ccc;
+  box-sizing: border-box; /* Include padding and border in the element's total width and height */
+}
+
+.cell-I {
+  background: rgb(80, 227, 230);
+  border: 3px solid rgba(80, 227, 230, 0.7);
+  border-bottom-color: rgba(80, 227, 230, 0.1);
+  border-right-color: rgba(80, 227, 230, 0.1);
+  border-top-color: rgba(255, 255, 255, 0.7);
+  border-left-color: rgba(255, 255, 255, 0.7);
+}
+.cell-J {
+  background: rgb(36, 95, 223);
+  border: 3px solid rgba(36, 95, 223, 0.7);
+  border-bottom-color: rgba(36, 95, 223, 0.1);
+  border-right-color: rgba(36, 95, 223, 0.1);
+  border-top-color: rgba(255, 255, 255, 0.7);
+  border-left-color: rgba(255, 255, 255, 0.7);
+}
+.cell-L {
+  background: rgb(223, 173, 36);
+  border: 3px solid rgba(223, 173, 36, 0.7);
+  border-bottom-color: rgba(223, 173, 36, 0.1);
+  border-right-color: rgba(223, 173, 36, 0.1);
+  border-top-color: rgba(255, 255, 255, 0.7);
+  border-left-color: rgba(255, 255, 255, 0.7);
+}
+.cell-O {
+  background: rgb(223, 217, 36);
+  border: 3px solid rgba(223, 217, 36, 0.7);
+  border-bottom-color: rgba(223, 217, 36, 0.1);
+  border-right-color: rgba(223, 217, 36, 0.1);
+  border-top-color: rgba(255, 255, 255, 0.7);
+  border-left-color: rgba(255, 255, 255, 0.7);
+}
+.cell-S {
+  background: rgb(48, 211, 56);
+  border: 3px solid rgba(48, 211, 56, 0.7);
+  border-bottom-color: rgba(48, 211, 56, 0.1);
+  border-right-color: rgba(48, 211, 56, 0.1);
+  border-top-color: rgba(255, 255, 255, 0.7);
+  border-left-color: rgba(255, 255, 255, 0.7);
+}
+.cell-T {
+  background: rgb(132, 61, 198);
+  border: 3px solid rgba(132, 61, 198, 0.7);
+  border-bottom-color: rgba(132, 61, 198, 0.1);
+  border-right-color: rgba(132, 61, 198, 0.1);
+  border-top-color: rgba(255, 255, 255, 0.7);
+  border-left-color: rgba(255, 255, 255, 0.7);
+}
+.cell-Z {
+  background: rgb(227, 78, 78);
+  border: 3px solid rgba(227, 78, 78, 0.7);
+  border-bottom-color: rgba(227, 78, 78, 0.1);
+  border-right-color: rgba(227, 78, 78, 0.1);
+  border-top-color: rgba(255, 255, 255, 0.7);
+  border-left-color: rgba(255, 255, 255, 0.7);
+}
